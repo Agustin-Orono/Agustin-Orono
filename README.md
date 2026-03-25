@@ -44,10 +44,10 @@ Recién graduado de la Tecnicatura Superior en Análisis y Programación de Apli
 
 ### 📂 Proyectos Destacados
 
-| Proyecto | Descripción | Demo / Vista Previa |
-| :--- | :--- | :--- |
-| **🌐 Biblioteca Virtual** | Aplicación web completa para gestión de biblioteca digital.<br><br>✔️ Autenticación y gestión de usuarios<br>✔️ Carga de archivos PDF con metadatos<br>✔️ Lector PDF integrado<br><br>**Stack:** ![C#](https://img.shields.io/badge/-C%23-blue) ![ASP.NET](https://img.shields.io/badge/-ASP.NET-purple) ![SQL](https://img.shields.io/badge/-SQL%20Server-red) | <img src="https://placehold.co/400x250/333333/FFFFFF/png?text=Sube+aqui+tu+GIF+de+la+Biblioteca" width="400px" alt="Demo Biblioteca"><br><br>[🔗 Ver Código en el Repositorio](#) |
-| **📦 Sistema de Control de Stock** | Aplicación de escritorio para gestión de inventario y ventas.<br><br>✔️ Sistema de roles y permisos<br>✔️ Cálculo automático de precios<br>✔️ Generación de reportes<br><br>**Stack:** ![VB](https://img.shields.io/badge/-VB.NET-blue) ![SQL](https://img.shields.io/badge/-SQL%20Server-red) | <img src="https://placehold.co/400x250/333333/FFFFFF/png?text=Sube+aqui+tu+GIF+del+Stock" width="400px" alt="Demo Stock"><br><br>[🔗 Ver Código en el Repositorio](#) |
+| Proyecto | Descripción |
+| :--- | :--- |
+| **🌐 Biblioteca Virtual** | Aplicación web completa para gestión de biblioteca digital.<br><br>✔️ Autenticación y gestión de usuarios<br>✔️ Carga de archivos PDF con metadatos<br>✔️ Lector PDF integrado<br><br>**Stack:** ![C#](https://img.shields.io/badge/-C%23-blue) ![ASP.NET](https://img.shields.io/badge/-ASP.NET-purple) ![SQL](https://img.shields.io/badge/-SQL%20Server-red)<br><br>[🔗 Ver Código en el Repositorio](#) |
+| **📦 Sistema de Control de Stock** | Aplicación de escritorio para gestión de inventario y ventas.<br><br>✔️ Sistema de roles y permisos<br>✔️ Cálculo automático de precios<br>✔️ Generación de reportes<br><br>**Stack:** ![VB](https://img.shields.io/badge/-VB.NET-blue) ![SQL](https://img.shields.io/badge/-SQL%20Server-red)<br><br>[🔗 Ver Código en el Repositorio](#) |
 
 ---
 
